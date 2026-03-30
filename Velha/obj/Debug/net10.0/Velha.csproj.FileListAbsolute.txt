@@ -1,0 +1,14 @@
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\Velha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\Velha.AssemblyInfoInputs.cache
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\Velha.AssemblyInfo.cs
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\Velha.csproj.CoreCompileInputs.cache
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\bin\Debug\net10.0\Velha.exe
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\bin\Debug\net10.0\Velha.deps.json
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\bin\Debug\net10.0\Velha.runtimeconfig.json
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\bin\Debug\net10.0\Velha.dll
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\bin\Debug\net10.0\Velha.pdb
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\Velha.dll
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\refint\Velha.dll
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\Velha.pdb
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\Velha.genruntimeconfig.cache
+C:\Users\Usuário\gabriel\csharp_ws\Velha\Velha\obj\Debug\net10.0\ref\Velha.dll
